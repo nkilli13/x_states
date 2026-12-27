@@ -1,0 +1,88 @@
+
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #222;
+  }
+  
+  .app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+  }
+  
+  .app h1 {
+    margin: 0 0 10px;
+    font-size: 32px;
+    font-weight: 700;
+  }
+  
+  .subtitle {
+    margin: 0 0 35px;
+    color: #666;
+    font-size: 16px;
+  }
+  
+  .location-selector {
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  .select-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+  }
+  
+  .select-group label {
+    font-size: 15px;
+    font-weight: 600;
+  }
+  
+  .select-group select {
+    width: 100%;
+    height: 45px;
+    padding: 0 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+  }
+  
+  .select-group select:focus {
+    border-color: #2563eb;
+  }
+  
+  .select-group select:disabled {
+    background: #eee;
+    color: #999;
+    cursor: not-allowed;
+  }
+  
+  .selection-result {
+    margin: 8px 0 0;
+    padding: 14px;
+    border-radius: 6px;
+    background: #e8f5e9;
+    color: #236b2c;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.5;
+  }
+  

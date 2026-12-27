@@ -1,1 +1,5 @@
-assessment/node_modules/
+node_modules
+assessment/node_modules
+.vscode/
+build/
+.env
